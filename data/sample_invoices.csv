@@ -1,0 +1,10 @@
+invoice_number,client_name,client_company,client_country,client_email,currency,issue_date,due_date,status,payment_terms,description,quantity,unit_price,line_discount_percent,discount_percent,discount_amount,tax_percent,withholding_percent,amount_paid,notes
+INV-2026-0001,Sarah Miller,Bright Studio LLC,United States,sarah@example.com,USD,2026-01-05,2026-01-19,paid,Net 14,Website development (hours),40,25,0,0,0,0,0,1000.00,
+INV-2026-0002,James Carter,Carter Media,United Kingdom,james@example.com,GBP,2026-01-12,2026-01-26,paid,Net 14,Monthly design retainer,1,1200,0,0,0,0,0,1200.00,
+INV-2026-0003,Fatima Noor,Noor Traders,Pakistan,fatima@example.com,PKR,2026-02-03,2026-03-05,sent,Net 30,E-commerce store setup,1,150000,0,0,0,0,5,100000.00,
+INV-2026-0004,Lukas Weber,Weber GmbH,Germany,lukas@example.com,EUR,2026-02-10,2026-02-24,sent,Net 14,Landing page design,2,450,10,0,0,0,0,0.00,
+INV-2026-0005,Omar Haddad,Haddad Retail,UAE,omar@example.com,AED,2026-03-02,2026-03-09,draft,Net 7,Social media creatives (pack),3,1000,0,0,0,0,0,0.00,
+INV-2026-0006,Sarah Miller,Bright Studio LLC,United States,sarah@example.com,USD,2026-03-08,2026-03-22,sent,Net 14,Logo design,1,500,0,10,0,0,0,0.00,
+INV-2026-0006,Sarah Miller,Bright Studio LLC,United States,sarah@example.com,USD,2026-03-08,2026-03-22,sent,Net 14,Brand guide,1,250,0,10,0,0,0,0.00,
+INV-2026-0007,James Carter,Carter Media,United Kingdom,james@example.com,GBP,2026-03-15,2026-03-29,cancelled,Net 14,Cancelled project deposit,1,300,0,0,0,0,0,0.00,
+INV-2026-0008,Fatima Noor,Noor Traders,Pakistan,fatima@example.com,PKR,2026-03-20,2026-03-20,sent,Due on receipt,Accounting software training,1,80000,0,0,0,16,0,0.00,
